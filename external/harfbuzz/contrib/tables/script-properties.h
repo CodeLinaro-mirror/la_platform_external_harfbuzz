@@ -112,6 +112,7 @@ static const struct script_property script_properties[] = {
   {0xae0, 0xae3, HB_Script_Gujarati},
   {0xae6, 0xaef, HB_Script_Gujarati},
   {0xaf1, 0xaf1, HB_Script_Gujarati},
+#endif
   {0xb01, 0xb03, HB_Script_Oriya},
   {0xb05, 0xb0c, HB_Script_Oriya},
   {0xb0f, 0xb10, HB_Script_Oriya},
@@ -126,6 +127,7 @@ static const struct script_property script_properties[] = {
   {0xb5c, 0xb5d, HB_Script_Oriya},
   {0xb5f, 0xb63, HB_Script_Oriya},
   {0xb66, 0xb71, HB_Script_Oriya},
+  #ifndef REVERIE
   {0xb82, 0xb83, HB_Script_Tamil},
   {0xb85, 0xb8a, HB_Script_Tamil},
   {0xb8e, 0xb90, HB_Script_Tamil},
@@ -181,7 +183,7 @@ static const struct script_property script_properties[] = {
   {0xd60, 0xd63, HB_Script_Malayalam},
   {0xd66, 0xd75, HB_Script_Malayalam},
   {0xd79, 0xd7f, HB_Script_Malayalam},
-#endif
+  #endif
   {0xd82, 0xd83, HB_Script_Sinhala},
   {0xd85, 0xd96, HB_Script_Sinhala},
   {0xd9a, 0xdb1, HB_Script_Sinhala},
@@ -193,10 +195,10 @@ static const struct script_property script_properties[] = {
   {0xdd6, 0xdd6, HB_Script_Sinhala},
   {0xdd8, 0xddf, HB_Script_Sinhala},
   {0xdf2, 0xdf4, HB_Script_Sinhala},
-#ifndef REVERIE
+  #ifndef REVERIE
   {0xe01, 0xe3a, HB_Script_Thai},
   {0xe40, 0xe5b, HB_Script_Thai},
-#endif
+  #endif
   {0xe81, 0xe82, HB_Script_Lao},
   {0xe84, 0xe84, HB_Script_Lao},
   {0xe87, 0xe88, HB_Script_Lao},
@@ -307,9 +309,10 @@ static const struct script_property script_properties[] = {
 };
 
 #ifdef REVERIE
-static const unsigned script_properties_count = 153;
+static const unsigned script_properties_count = 167; 
 #else
 static const unsigned script_properties_count = 277;
 #endif
+
 
 #endif  // SCRIPT_PROPERTIES_H_
