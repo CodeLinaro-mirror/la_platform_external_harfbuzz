@@ -35,6 +35,7 @@ ifeq ($(MULTI_LANG_ENGINE),REVERIE)
 LOCAL_LDFLAGS := vendor/qcom/proprietary/qrdplus/globalization/engine/revload.a
 endif
 
+
 LOCAL_SRC_FILES:= \
         contrib/harfbuzz-freetype.c \
         contrib/harfbuzz-unicode-icu.c \
@@ -63,7 +64,8 @@ LOCAL_SHARED_LIBRARIES := \
         libcutils \
         libicuuc \
         libicui18n \
-        libutils
+        libutils \
+        liblog
 
 LOCAL_STATIC_LIBRARIES := \
         libft2
@@ -85,4 +87,3 @@ LOCAL_MODULE:= libharfbuzz
 
 
 include $(BUILD_SHARED_LIBRARY)
-
