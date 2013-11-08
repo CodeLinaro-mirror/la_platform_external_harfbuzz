@@ -27,6 +27,15 @@ LOCAL_ARM_MODE := arm
 
 LOCAL_MODULE_TAGS := optional
 
+ifeq ($(MULTI_LANG_ENGINE),REVERIE)
+LOCAL_CFLAGS += -DREVERIE
+endif
+
+ifeq ($(MULTI_LANG_ENGINE),REVERIE)
+LOCAL_LDFLAGS := $(PRODUCT_RENDERING_ENGINE_REVLOAD)
+endif
+
+
 LOCAL_SRC_FILES:= \
         contrib/harfbuzz-freetype.c \
         contrib/harfbuzz-unicode-icu.c \
